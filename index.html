@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Autentica Restaurant – Oran</title>
+    <meta name="description" content="Autentica Restaurant à Oran – Cuisine authentique, pizzas artisanales, produits frais. Repas sur place, drive, livraison." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">AUTENTICA</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="active">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#avis">Avis</a></li>
+                <li><a href="#gallery">Galerie</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i> 4,8 <span>· 201 avis</span>
+            </div>
+            <h1 class="hero-title">Autentica</h1>
+            <p class="hero-subtitle">Restaurant · Oran</p>
+            <p class="hero-desc">Cuisine authentique, produits frais et saveurs uniques</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">Voir le menu</a>
+                <a href="tel:0557826390" class="btn btn-outline"><i class="fas fa-phone"></i> 0557 82 63 90</a>
+            </div>
+            <div class="hero-tags">
+                <span><i class="fas fa-utensils"></i> Repas sur place</span>
+                <span><i class="fas fa-car"></i> Drive</span>
+                <span><i class="fas fa-motorcycle"></i> Livraison</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Notre histoire</span>
+                <h2 class="section-title">À propos</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Bienvenue chez <strong>Autentica</strong>, votre restaurant de référence à Oran. Nous vous proposons une cuisine authentique préparée avec des produits frais et de qualité.</p>
+                    <p>Notre spécialité ? La pizza à la burrata, une explosion de saveurs qui fait l'unanimité ! Que vous soyez amateur de gratins, de pizzas margherita ou de cheeseburgers, notre carte saura ravir vos papilles.</p>
+                    <p>Dans un cadre chaleureux et convivial, venez partager un moment unique autour de plats généreux.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">4,8</span>
+                            <span class="stat-label">Note moyenne</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">201+</span>
+                            <span class="stat-label">Avis clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1–1k DA</span>
+                            <span class="stat-label">Par personne</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Adresse</strong>
+                            <span>PCC6+HQX, Oran</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Horaires</strong>
+                            <span>Ouvert · Ferme à 00:30</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <strong>Téléphone</strong>
+                            <span>0557 82 63 90</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-wallet"></i>
+                        <div>
+                            <strong>Prix</strong>
+                            <span>1–1 000 DA par personne</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MENU ==================== -->
+    <section class="section menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Découvrez</span>
+                <h2 class="section-title">Menu & Plats populaires</h2>
+            </div>
+
+            <div class="menu-category-title">Populaires</div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Pizza Margherita</h3>
+                        <p>La classique revisitée : tomate, mozzarella, basilic frais</p>
+                        <span class="menu-price">À partir de 600 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1552539618-7eec9b4d3880?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Pizza à la Burrata</h3>
+                        <p>Notre spécialité maison – burrata crémeuse, cœur coulant</p>
+                        <span class="menu-price">À partir de 800 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Gratin dauphinois</h3>
+                        <p>Gratin généreux au four, fondant et savoureux</p>
+                        <span class="menu-price">À partir de 500 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Cheeseburger</h3>
+                        <p>Burger artisanal, viande grillée, cheddar fondant</p>
+                        <span class="menu-price">À partir de 700 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Poulet rôti</h3>
+                        <p>Poulet fermier rôti aux herbes, accompagnement du jour</p>
+                        <span class="menu-price">À partir de 900 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Pizza artisanale</h3>
+                        <p>Pâte faite maison, garniture au choix</p>
+                        <span class="menu-price">À partir de 550 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Pâtes Carbonara</h3>
+                        <p>Pâtes fraîches, crème, lardons, parmesan et œuf</p>
+                        <span class="menu-price">À partir de 650 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Lasagne</h3>
+                        <p>Lasagne maison, viande hachée, béchamel, gratinée au four</p>
+                        <span class="menu-price">À partir de 750 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Salade César</h3>
+                        <p>Salade verte, poulet grillé, parmesan, croûtons, sauce césar</p>
+                        <span class="menu-price">À partir de 550 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Tiramisu</h3>
+                        <p>Dessert italien, mascarpone, café, cacao – fait maison</p>
+                        <span class="menu-price">À partir de 400 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1599053581544-b9c0b3165f60?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Couscous Royal</h3>
+                        <p>Semoule fine, légumes, merguez, poulet, bouillon parfumé</p>
+                        <span class="menu-price">À partir de 900 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1515516969-d4008cc6241a?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Tajine poulet</h3>
+                        <p>Tajine de poulet aux olives et citron confit, servi avec pain</p>
+                        <span class="menu-price">À partir de 850 DA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category-title">Sandwichs</div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Sandwich Mixte</h3>
+                        <p>دجاج متبل مع لحم مفروم (كفتة) وجبن ذائب · Poulet mariné, kefta, fromage fondu</p>
+                        <span class="menu-price">À partir de 500 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Sandwich Merguez</h3>
+                        <p>مرقاز (سجق) مع بطاطا مقلية وصلصة الجبن في باغيت مقرمش</p>
+                        <span class="menu-price">À partir de 450 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Sandwich Kebda</h3>
+                        <p>كبدة دجاج متبلة بالثوم والتوابل (مشرملة) في خبز ساخن · Foie de poulet épicé</p>
+                        <span class="menu-price">À partir de 400 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1606755962773-d324e0a13030?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Sandwich Zinger</h3>
+                        <p>فيليه دجاج مقرمش (Crispy)، خس، مايونيز، جبن شيدر · Filet de poulet crispy</p>
+                        <span class="menu-price">À partir de 550 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1534352956036-cd81e27dd615?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Fajita / Francesco</h3>
+                        <p>شرائح دجاج مع فطر، فلفل ألوان، ذرة، جبن موزاريلا · Poulet, champignons, poivrons</p>
+                        <span class="menu-price">À partir de 650 DA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category-title">Tacos & Burgers</div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Tacos Algérien</h3>
+                        <p>تاكوس جزائري - حجم عادي (X) وعملاق (XL) بالدجاج أو اللحم، بطاطا، صوص جبن منزلي</p>
+                        <span class="menu-price">X: 700 DA · XL: 1 000 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1586816001966-79b736744398?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Craft Burger</h3>
+                        <p>كرافت برغر - خبز بريوش، لحم طازج (غير مجمد)، جبن شيدر، صوص خاص</p>
+                        <span class="menu-price">À partir de 750 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Smash Burger</h3>
+                        <p>سماش برغر - صيحة البرغر الرقيقة والمقرمشة، مطلوبة بشدة</p>
+                        <span class="menu-price">À partir de 650 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1562967914-608f82629710?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Crispy Chicken Burger</h3>
+                        <p>برغر دجاج مقرمش - دجاج كرسبي، كولسلو، مايونيز · Poulet croustillant</p>
+                        <span class="menu-price">À partir de 600 DA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category-title">Plats chauds</div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1534790566855-4cb788d38976?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Plat Grillades Mixte</h3>
+                        <p>شواية ميكس - أسياخ دجاج ولحم مفروم مشوي، أرز، بطاطا مقلية، سلطة</p>
+                        <span class="menu-price">À partir de 950 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1527477396000-e27163b4be8c?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Plat Tenders</h3>
+                        <p>دجاج مقرمش بروستد - قطع دجاج مقرمشة مع بطاطا وصلصات · Chicken tenders</p>
+                        <span class="menu-price">À partir de 800 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Karantika</h3>
+                        <p>كاراتيكا عصرية - تقدم في صحن مع هريسة وكمون · Plat économique et rapide</p>
+                        <span class="menu-price">À partir de 300 DA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category-title">Accompagnements</div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Frites Cheddar</h3>
+                        <p>بطاطا مقلية مغطاة بصلصة الشيدر الساخنة وقطع مقرمشات · Loaded fries au cheddar</p>
+                        <span class="menu-price">À partir de 350 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1625938145744-e380515399b5?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Mozzarella Sticks</h3>
+                        <p>أصابع موزاريلا مقرمشة - مقبلات ساخنة ومطاطية · Mozzarella panée croustillante</p>
+                        <span class="menu-price">À partir de 400 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1639024471283-03518883512d?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Onion Rings</h3>
+                        <p>حلقات بصل مقرمشة - إضافة محبوبة للجميع · Beignets d'oignon croustillants</p>
+                        <span class="menu-price">À partir de 300 DA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category-title">Sauces</div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Sauce Algérienne</h3>
+                        <p>الصلصة الجزائرية - أساسية ولا غنى عنها · La sauce incontournable de la maison</p>
+                        <span class="menu-price">+ 50 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Sauce Toum</h3>
+                        <p>صلصة الثومية - مرافقة ممتازة للدجاج · Sauce à l'ail, parfaite avec le poulet</p>
+                        <span class="menu-price">+ 50 DA</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1528736235302-52922df5c122?w=400&h=300&fit=crop');"></div>
+                    <div class="menu-body">
+                        <h3>Sauce Cheddar</h3>
+                        <p>صلصة الشيدر الساخنة - تصب أمام الزبون · Sauce cheddar versée à chaud</p>
+                        <span class="menu-price">+ 80 DA</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== REVIEWS ==================== -->
+    <section class="section reviews" id="avis">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Ils parlent de nous</span>
+                <h2 class="section-title">Avis clients</h2>
+            </div>
+            <div class="reviews-summary">
+                <div class="review-score">
+                    <span class="score">4,8</span>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="score-count">Basé sur 201 avis</span>
+                </div>
+                <div class="review-bars">
+                    <div class="bar-row"><span>5 ★</span><div class="bar"><div class="bar-fill" style="width:85%"></div></div><span>85%</span></div>
+                    <div class="bar-row"><span>4 ★</span><div class="bar"><div class="bar-fill" style="width:10%"></div></div><span>10%</span></div>
+                    <div class="bar-row"><span>3 ★</span><div class="bar"><div class="bar-fill" style="width:3%"></div></div><span>3%</span></div>
+                    <div class="bar-row"><span>2 ★</span><div class="bar"><div class="bar-fill" style="width:1%"></div></div><span>1%</span></div>
+                    <div class="bar-row"><span>1 ★</span><div class="bar"><div class="bar-fill" style="width:1%"></div></div><span>1%</span></div>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card highlight">
+                    <div class="review-header">
+                        <div class="review-avatar" style="background:#c0392b;">K</div>
+                        <div>
+                            <strong>Kader H</strong>
+                            <span>Local Guide · 74 avis</span>
+                        </div>
+                    </div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Rien à dire, les plats sont juste délicieux. Mention spéciale à la pizza à la burrata de l'artisan ! Les produits sont frais et de qualité. C'est un des restaurants sur Oran qui m'a le plus plu ! À faire sans hésiter !"</p>
+                    <span class="review-date">Il y a un mois</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" style="background:#2980b9;">Z</div>
+                        <div>
+                            <strong>Zak</strong>
+                            <span>Local Guide · 14 avis · 18 photos</span>
+                        </div>
+                    </div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Restaurant très chaleureux mais un peu petit. La pâte des pizzas est très bonne."</p>
+                    <span class="review-date">Il y a 5 mois</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" style="background:#27ae60;">M</div>
+                        <div>
+                            <strong>Max ĐiWølf</strong>
+                            <span>Local Guide · 22 avis · 13 photos</span>
+                        </div>
+                    </div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Not only the place is amazing, but the people behind it are top notch. Their menu is very unique and respects the cultural cuisine."</p>
+                    <span class="review-date">Il y a un an</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALLERY ==================== -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Immortalisé</span>
+                <h2 class="section-title">Galerie photos</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&h=400&fit=crop');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&h=400&fit=crop');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=400&fit=crop');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600&h=400&fit=crop');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=400&fit=crop');"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Retrouvez-nous</span>
+                <h2 class="section-title">Contact</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Adresse</h3>
+                        <p>PCC6+HQX, Oran</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>Téléphone</h3>
+                        <p>0557 82 63 90</p>
+                        <a href="tel:0557826390" class="contact-link"><i class="fas fa-phone"></i> Appeler</a>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Horaires</h3>
+                        <p>Ouvert aujourd'hui · Ferme à 00:30</p>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://maps.google.com/maps?q=PCC6%2BHQX%20Oran&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        width="100%"
+                        height="100%"
+                        style="border:0;border-radius:12px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Carte Autentica Restaurant Oran">
+                    </iframe>
+                    <a href="https://maps.google.com/?q=PCC6%2BHQX+Oran" target="_blank" class="contact-map-btn">
+                        <i class="fas fa-directions"></i> Ouvrir dans Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>AUTENTICA</h3>
+                <p>Restaurant · Oran</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#avis">Avis</a></li>
+                    <li><a href="#gallery">Galerie</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Repas sur place</a></li>
+                    <li><a href="#">Drive disponible</a></li>
+                    <li><a href="#">Livraison sans contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:0557826390">0557 82 63 90</a></li>
+                    <li><a href="https://maps.google.com/?q=PCC6%2BHQX+Oran" target="_blank">PCC6+HQX, Oran</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Autentica Restaurant. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="main.js"></script>
+</body>
+</html>
